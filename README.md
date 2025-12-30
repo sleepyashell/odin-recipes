@@ -1,2 +1,6 @@
 # odin-recipes
-Completing foundations course from The Odin Project (Project: Recipes)
+COMPLETING FOUNDATIONS COURSE FROM THE ODIN PROJECT
+
+Current Lesson ->  Project: Recipes
+
+Implementing basic HTML skills and practicing to make good git commit messages.
